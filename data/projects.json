@@ -1266,5 +1266,393 @@
       }
     ],
     "updated": "2026-11-23"
+  },
+  {
+    "id": "step-monastir-nord-tunisie",
+    "name": {
+      "fr": "Complexe épuratoire de Monastir Nord",
+      "en": "Monastir North wastewater treatment complex"
+    },
+    "country": "TN",
+    "sector": "eau",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "Le complexe épuratoire de Monastir Nord, en Tunisie, doit traiter 13 200 m³/j d'eaux usées domestiques et 6 000 m³/j d'effluents industriels. Son coût total est de 97,91 millions d'euros, dont un prêt de 71 millions d'euros accordé par la BAD le 25 novembre 2026. L'Office national de l'assainissement (ONAS) met le projet en œuvre. Le Mécanisme de financement du Processus de Rome (Plan Mattei) figure aussi parmi les bailleurs.", "en": "The Monastir North wastewater treatment complex, in Tunisia, is to treat 13,200 m³/day of domestic wastewater and 6,000 m³/day of industrial effluent. Its total cost is €97.91 million, including a €71 million loan granted by the AfDB on 25 November 2026. The National Sanitation Office (ONAS) is implementing the project. The Rome Process Financing Facility (Mattei Plan) is also among the funders."},
+    "capacity": {
+      "fr": "13 200 m³/j (eaux usées domestiques) et 6 000 m³/j (effluents industriels)",
+      "en": "13,200 m³/day (domestic wastewater) and 6,000 m³/day (industrial effluent)"
+    },
+    "cost": {
+      "amount": 97.91,
+      "currency": "EUR",
+      "unit": "millions",
+      "note": {
+        "fr": "Coût total selon la BAD, dont un prêt de la BAD de 71 millions d'euros.",
+        "en": "Total cost according to the AfDB, including a €71 million AfDB loan."
+      }
+    },
+    "owner": [
+      {
+        "fr": "Office national de l'assainissement (ONAS)",
+        "en": "National Sanitation Office (ONAS)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      },
+      {
+        "fr": "Mécanisme de financement du Processus de Rome (Plan Mattei)",
+        "en": "Rome Process Financing Facility (Mattei Plan)"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-25",
+        "type": "financement",
+        "text": {
+          "fr": "Le 25 novembre 2026, le conseil d'administration de la BAD accorde un prêt de 71 millions d'euros pour le complexe épuratoire de Monastir Nord.",
+          "en": "On 25 November 2026, the AfDB Board of Directors grants a €71 million loan for the Monastir North wastewater treatment complex."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-engage-71-98985",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Tunisie : la Banque africaine de développement engage 71 millions d'euros pour le traitement et la réutilisation des eaux usées de Monastir",
+            "published": "2026-11-27",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "prorev-electrification-rurale-mauritanie",
+    "name": {
+      "fr": "Programme PROREV d'électrification rurale (Mauritanie)",
+      "en": "PROREV rural electrification programme (Mauritania)"
+    },
+    "country": "MR",
+    "sector": "energie",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "Le PROREV est un programme d'électrification rurale en Mauritanie, mis en œuvre par la SOMELEC. Sa première tranche, approuvée par le Groupe de la BAD le 25 novembre 2026, doit raccorder environ 154 500 personnes dans 55 localités. Le FAD y apporte 17,8 millions de dollars et le Fonds vert pour le climat 6 millions de dollars. Le Mécanisme de financement du Processus de Rome apporte 16,4 millions d'euros et un don de 1 million d'euros.", "en": "PROREV is a rural electrification programme in Mauritania, implemented by SOMELEC. Its first phase, approved by the AfDB Group on 25 November 2026, is to connect about 154,500 people in 55 localities. The ADF is contributing $17.8 million and the Green Climate Fund $6 million. The Rome Process Financing Facility is contributing €16.4 million and a €1 million grant."},
+    "capacity": {
+      "fr": "près de 13 MWc solaires, 42 MWh de stockage, environ 1 600 km de réseaux MT/BT (première tranche)",
+      "en": "nearly 13 MWp of solar, 42 MWh of storage, about 1,600 km of MV/LV networks (first phase)"
+    },
+    "cost": null,
+    "owner": [
+      {
+        "fr": "Société mauritanienne d'électricité (SOMELEC)",
+        "en": "Mauritanian Electricity Company (SOMELEC)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Fonds africain de développement",
+        "en": "African Development Fund"
+      },
+      {
+        "fr": "Mécanisme de financement du Processus de Rome",
+        "en": "Rome Process Financing Facility"
+      },
+      {
+        "fr": "Fonds vert pour le climat",
+        "en": "Green Climate Fund"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-25",
+        "type": "financement",
+        "text": {
+          "fr": "Le 25 novembre 2026, le Groupe de la BAD approuve le financement de la première tranche du PROREV, qui doit raccorder environ 154 500 personnes.",
+          "en": "On 25 November 2026, the AfDB Group approves financing for the first phase of PROREV, which is to connect about 154,500 people."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/press-releases/mauritanie-groupe-banque-africaine-developpement-98989",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Mauritanie : le Groupe de la Banque africaine de développement approuve un financement pour raccorder 154 500 personnes en milieu rural à l'électricité",
+            "published": "2026-11-27",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "terminal-lct-port-lome-consolidation",
+    "name": {
+      "fr": "Consolidation des infrastructures de Lomé Container Terminal (LCT)",
+      "en": "Lomé Container Terminal (LCT) infrastructure consolidation"
+    },
+    "country": "TG",
+    "sector": "transport",
+    "stage": 4,
+    "status": "publié",
+    "summary": {"fr": "Lomé Container Terminal (LCT), au port de Lomé, a réceptionné le 25 novembre 2026 les travaux de consolidation de ses infrastructures. Eiffage les a exécutés depuis juin 2026, pour environ 13 milliards de francs CFA selon le portail officiel togolais. Les travaux comprennent un dragage d'environ 40 000 m³.", "en": "On 25 November 2026, Lomé Container Terminal (LCT), at the Port of Lomé, took delivery of the works to consolidate its infrastructure. Eiffage carried them out from June 2026, for about 13 billion CFA francs according to Togo's official portal. The works include about 40,000 m³ of dredging."},
+    "capacity": null,
+    "cost": {
+      "amount": 13,
+      "currency": "XOF",
+      "unit": "milliards",
+      "note": {
+        "fr": "Montant approximatif (« environ ») selon la source.",
+        "en": "Approximate amount (\"about\") according to the source."
+      }
+    },
+    "owner": [
+      "Lomé Container Terminal"
+    ],
+    "lenders": null,
+    "contractors": [
+      "Eiffage"
+    ],
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-25",
+        "type": "travaux",
+        "text": {
+          "fr": "Le 25 novembre 2026, Lomé Container Terminal réceptionne les travaux de consolidation de ses infrastructures, exécutés par Eiffage depuis juin 2026.",
+          "en": "On 25 November 2026, Lomé Container Terminal takes delivery of the works to consolidate its infrastructure, carried out by Eiffage since June 2026."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.republiquetogolaise.tg/logistique/2611-12534-port-de-lome-13-milliards-fcfa-investis-dans-le-renforcement-des-infrastructures-de-lct",
+            "publisher": "République togolaise – Togo Officiel",
+            "title": "Port de Lomé : 13 milliards FCFA investis dans le renforcement des infrastructures de LCT",
+            "published": "2026-11-26",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "pursdep-hydraulique-senegal-oriental",
+    "name": {
+      "fr": "Projet d'urgence PURSDEP (forages et châteaux d'eau)",
+      "en": "PURSDEP emergency project (boreholes and water towers)"
+    },
+    "country": "SN",
+    "sector": "eau",
+    "stage": 3,
+    "status": "publié",
+    "summary": {"fr": "Le PURSDEP est un projet d'urgence d'hydraulique au Sénégal, de 10 milliards de francs CFA, entièrement financé par l'État selon la présidence. Il prévoit 60 nouveaux forages, la mise en service de 51 forages inachevés et 15 châteaux d'eau, pour 682 000 bénéficiaires annoncés. Le président de la République l'a lancé le 28 novembre 2026 à Koussanar, selon un message de la présidence sur X. Ce message ne nomme pas de maître d'ouvrage et ne donne pas de calendrier.", "en": "PURSDEP is a 10 billion CFA franc emergency water supply project in Senegal, fully funded by the State according to the Presidency. It provides for 60 new boreholes, the commissioning of 51 unfinished boreholes and 15 water towers, for 682,000 announced beneficiaries. The President of the Republic launched it on 28 November 2026 in Koussanar, according to a Presidency post on X. The post names no project owner and gives no timetable."},
+    "capacity": {
+      "fr": "60 nouveaux forages, 51 forages inachevés, 15 châteaux d'eau ; 682 000 bénéficiaires annoncés",
+      "en": "60 new boreholes, 51 unfinished boreholes, 15 water towers; 682,000 announced beneficiaries"
+    },
+    "cost": {
+      "amount": 10,
+      "currency": "XOF",
+      "unit": "milliards",
+      "note": {
+        "fr": "Entièrement financé par l'État, selon la présidence de la République.",
+        "en": "Fully funded by the State, according to the Presidency."
+      }
+    },
+    "owner": null,
+    "lenders": null,
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-28",
+        "type": "travaux",
+        "text": {
+          "fr": "Le 28 novembre 2026 à Koussanar, le président sénégalais lance le PURSDEP, projet d'urgence de 10 milliards de francs CFA financé par l'État.",
+          "en": "On 28 November 2026 in Koussanar, Senegal's President launches PURSDEP, a 10 billion CFA franc emergency project funded by the State."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://x.com/PR_Senegal/status/2126725780696613295",
+            "publisher": {
+              "fr": "Présidence de la République du Sénégal",
+              "en": "Presidency of the Republic of Senegal"
+            },
+            "title": "Post X @PR_Senegal (lancement du PURSDEP à Koussanar)",
+            "published": "2026-11-28",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "compteurs-maf-tranche-c-nigeria",
+    "name": {
+      "fr": "Tranche C du Meter Acquisition Fund (compteurs électriques)",
+      "en": "Meter Acquisition Fund Tranche C (electricity meters)"
+    },
+    "country": "NG",
+    "sector": "energie",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "La tranche C du Meter Acquisition Fund porte sur l'installation de compteurs électriques au Nigeria. Par l'ordonnance NERC/2026/121, le régulateur NERC approuve 30 milliards de nairas pour cette tranche, au profit des 11 sociétés de distribution. Les installations doivent être achevées au plus tard le 31 mai 2027. La NERC a présenté l'ordonnance sur son compte X le 24 novembre 2026.", "en": "Tranche C of the Meter Acquisition Fund covers the installation of electricity meters in Nigeria. Under order NERC/2026/121, the regulator, NERC, approves 30 billion naira for this tranche, for the 11 distribution companies. Installation must be completed by 31 May 2027 at the latest. NERC presented the order on its X account on 24 November 2026."},
+    "capacity": null,
+    "cost": {
+      "amount": 30,
+      "currency": "NGN",
+      "unit": "milliards",
+      "note": {
+        "fr": "Montant approuvé par l'ordonnance NERC/2026/121 pour les 11 sociétés de distribution.",
+        "en": "Amount approved by order NERC/2026/121 for the 11 distribution companies."
+      }
+    },
+    "owner": null,
+    "lenders": null,
+    "contractors": null,
+    "target_date": "2027-05-31",
+    "milestones": [
+      {
+        "date": "2026-11",
+        "type": "reglementation",
+        "text": {
+          "fr": "En novembre 2026, l'ordonnance NERC/2026/121 du régulateur nigérian approuve 30 milliards de nairas pour la tranche C du Meter Acquisition Fund.",
+          "en": "In November 2026, order NERC/2026/121 from Nigeria's regulator approves 30 billion naira for Tranche C of the Meter Acquisition Fund."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://x.com/NERCNG/status/2125245566472904884",
+            "publisher": "NERC (Nigeria)",
+            "title": "Post X @NERCNG (ordonnance NERC/2026/121, MAF tranche C)",
+            "published": "2026-11-24",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "sdage-bassin-mono-togo-benin",
+    "name": {
+      "fr": "Schéma directeur d'aménagement et de gestion des eaux (SDAGE) du bassin du Mono",
+      "en": "Mono River Basin water development and management master plan (SDAGE)"
+    },
+    "country": "TG,BJ",
+    "sector": "eau",
+    "stage": 1,
+    "status": "publié",
+    "summary": {"fr": "Le SDAGE est le schéma directeur d'aménagement et de gestion des eaux du bassin du Mono, partagé par le Togo et le Bénin. Le 23 novembre 2026, l'Autorité du Bassin du Mono a lancé le recrutement de la firme qui l'élaborera en 14 mois. La mission est financée par un don du Fonds spécial de la Facilité africaine de l'eau (BAD), dont le montant n'est pas publié. Les candidatures sont attendues le 10 décembre 2026, selon le portail officiel togolais.", "en": "The SDAGE is the water development and management master plan for the Mono River Basin, shared by Togo and Benin. On 23 November 2026, the Mono Basin Authority began recruiting the firm that will prepare it over 14 months. The assignment is financed by a grant from the African Water Facility Special Fund (AfDB), whose amount has not been published. Applications are due on 10 December 2026, according to Togo's official portal."},
+    "capacity": null,
+    "cost": null,
+    "owner": [
+      {
+        "fr": "Autorité du Bassin du Mono (ABM)",
+        "en": "Mono Basin Authority (ABM)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Fonds spécial de la Facilité africaine de l'eau (BAD)",
+        "en": "African Water Facility Special Fund (AfDB)"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-23",
+        "type": "appel-d-offres",
+        "text": {
+          "fr": "Le 23 novembre 2026, la BAD publie l'avis à manifestation d'intérêt de l'Autorité du Bassin du Mono pour recruter la firme chargée du SDAGE.",
+          "en": "On 23 November 2026, the AfDB publishes the Mono Basin Authority's request for expressions of interest to recruit the firm responsible for the SDAGE."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/en/documents/ami-togo-firme-internationale-conduire-processus-98855",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "AMI - Togo - Firme internationale pour conduire le processus d'élaboration du Schéma Directeur d'Aménagement et de Gestion des Eaux (SDAGE) du Bassin du Fleuve Mono - PGEau-MONO",
+            "published": "2026-11-23",
+            "tier": "A"
+          },
+          {
+            "url": "https://www.republiquetogolaise.tg/agro/2711-12540-togo-benin-le-bassin-du-mono-bientot-dote-dun-schema-directeur",
+            "publisher": "République togolaise – Togo Officiel",
+            "title": "Togo-Benin : le Bassin du Mono bientôt doté d'un schéma directeur",
+            "published": "2026-11-27",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "projet-neda-extension-ci",
+    "name": {
+      "fr": "Opération nationale de numérisation et d'accès à l'électricité (NEDA), phase d'extension",
+      "en": "National Electricity Digitalization and Access (NEDA) operation, extension phase"
+    },
+    "country": "CI",
+    "sector": "energie",
+    "stage": 1,
+    "status": "publié",
+    "summary": {"fr": "CI-Énergies est le maître d'ouvrage de la phase d'extension de l'Opération nationale de numérisation et d'accès à l'électricité (NEDA), en Côte d'Ivoire. Le 25 novembre 2026, elle a lancé le recrutement de l'ingénieur-conseil chargé de surveiller et de contrôler les travaux. Les candidatures sont attendues le 10 décembre 2026. Ni le coût de l'extension ni son bailleur ne sont publiés.", "en": "CI-Énergies is the project owner for the extension phase of the National Electricity Digitalization and Access (NEDA) operation in Côte d'Ivoire. On 25 November 2026, it began recruiting the consulting engineer to supervise and inspect the works. Applications are due on 10 December 2026. Neither the cost of the extension nor its funder has been published."},
+    "capacity": null,
+    "cost": null,
+    "owner": [
+      "CI-Énergies"
+    ],
+    "lenders": null,
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-25",
+        "type": "appel-d-offres",
+        "text": {
+          "fr": "Le 25 novembre 2026, CI-Énergies publie l'avis à manifestation d'intérêt S 212/2026 pour l'ingénieur-conseil chargé de surveiller les travaux d'extension de NEDA.",
+          "en": "On 25 November 2026, CI-Énergies publishes request for expressions of interest S 212/2026 for the consulting engineer to supervise the NEDA extension works."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.cinergies.ci/wp-content/uploads/2026/11/AMI-S-212-2026.pdf",
+            "publisher": "CI-Énergies",
+            "title": "Avis de manifestations d'intérêt S 212/2026 : sélection d'un ingénieur-conseil pour la surveillance, le suivi et le contrôle des travaux de la phase d'extension du projet NEDA",
+            "published": "2026-11-25",
+            "tier": "A"
+          },
+          {
+            "url": "https://www.cinergies.ci/2026/11/25/ami-ingenieur-conseil-surveillance-suivi-et-controle-des-travaux-de-la-phase-dextension-du-projet-neda/",
+            "publisher": "CI-Énergies",
+            "title": "AMI - Ingénieur Conseil surveillance, suivi et contrôle des travaux de la phase d'extension du projet NEDA",
+            "published": "2026-11-25",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-11-30"
   }
 ]
