@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "number": 7,
+  "moved": [
+    {
+      "project_id": "step-monastir-nord-tunisie",
+      "line": {
+        "fr": "La BAD accorde le 25 novembre un prêt de 71 millions d'euros au complexe épuratoire de Monastir Nord, en Tunisie. Coût total : 97,91 millions d'euros.",
+        "en": "The AfDB granted a €71 million loan to the Monastir North wastewater treatment complex in Tunisia on 25 November. Total cost: €97.91 million."
+      }
+    },
+    {
+      "project_id": "prorev-electrification-rurale-mauritanie",
+      "line": {
+        "fr": "Le Groupe de la BAD approuve le 25 novembre la première tranche du PROREV, en Mauritanie. Elle doit raccorder environ 154 500 personnes dans 55 localités.",
+        "en": "The AfDB Group approved the first phase of PROREV in Mauritania on 25 November. It is to connect about 154,500 people in 55 localities."
+      }
+    },
+    {
+      "project_id": "compteurs-maf-tranche-c-nigeria",
+      "line": {
+        "fr": "Le régulateur nigérian NERC approuve 30 milliards de nairas pour la tranche C du Meter Acquisition Fund. Installations à achever au plus tard le 31 mai 2027.",
+        "en": "Nigeria's regulator, NERC, approved 30 billion naira for Tranche C of the Meter Acquisition Fund. Installation must be completed by 31 May 2027 at the latest."
+      }
+    },
+    {
+      "project_id": "terminal-lct-port-lome-consolidation",
+      "line": {
+        "fr": "Lomé Container Terminal réceptionne le 25 novembre les travaux de consolidation exécutés par Eiffage, pour environ 13 milliards de francs CFA.",
+        "en": "Lomé Container Terminal took delivery on 25 November of consolidation works carried out by Eiffage for about 13 billion CFA francs."
+      }
+    },
+    {
+      "project_id": "pursdep-hydraulique-senegal-oriental",
+      "line": {
+        "fr": "Le président sénégalais lance le 28 novembre à Koussanar le PURSDEP, projet d'urgence de 10 milliards de francs CFA. Il prévoit 60 nouveaux forages et 15 châteaux d'eau.",
+        "en": "Senegal's President launched PURSDEP, a 10 billion CFA franc emergency project, in Koussanar on 28 November. It provides for 60 new boreholes and 15 water towers."
+      }
+    },
+    {
+      "project_id": "sdage-bassin-mono-togo-benin",
+      "line": {
+        "fr": "L'Autorité du Bassin du Mono cherche la firme qui élaborera le SDAGE du bassin, par un avis publié par la BAD le 23 novembre. Candidatures attendues le 10 décembre.",
+        "en": "The Mono Basin Authority is seeking the firm that will prepare the basin's SDAGE, in a notice published by the AfDB on 23 November. Applications are due on 10 December."
+      }
+    },
+    {
+      "project_id": "projet-neda-extension-ci",
+      "line": {
+        "fr": "CI-Énergies lance le 25 novembre le recrutement de l'ingénieur-conseil des travaux d'extension de NEDA. Candidatures attendues le 10 décembre.",
+        "en": "CI-Énergies began recruiting the consulting engineer for the NEDA extension works on 25 November. Applications are due on 10 December."
+      }
+    }
+  ],
+  "deal": {
+    "project_id": "step-monastir-nord-tunisie",
+    "title": {
+      "fr": "La BAD prête 71 millions d'euros pour le complexe épuratoire de Monastir Nord",
+      "en": "AfDB lends €71 million for Tunisia's Monastir North wastewater treatment complex"
+    },
+    "body": {
+      "fr": "Le conseil d'administration de la BAD a accordé le 25 novembre 2026 un prêt de 71 millions d'euros au complexe épuratoire de Monastir Nord. La banque l'a annoncé le 27 novembre. L'Office national de l'assainissement (ONAS) met le projet en œuvre.\n\nLe coût total est de 97,91 millions d'euros, selon la BAD. Le Mécanisme de financement du Processus de Rome (Plan Mattei) figure aussi parmi les bailleurs.\n\nLe complexe tunisien doit traiter 13 200 m³/j d'eaux usées domestiques et 6 000 m³/j d'effluents industriels. La BAD présente l'opération comme un projet de traitement et de réutilisation des eaux usées. Le projet est distinct du PAQEE-RCC, autre programme de l'ONAS financé par la BAD.",
+      "en": "The AfDB Board of Directors granted a €71 million loan to the Monastir North wastewater treatment complex on 25 November 2026. The bank announced it on 27 November. The National Sanitation Office (ONAS) is implementing the project.\n\nThe total cost is €97.91 million, according to the AfDB. The Rome Process Financing Facility (Mattei Plan) is also among the funders.\n\nThe Tunisian complex is to treat 13,200 m³/day of domestic wastewater and 6,000 m³/day of industrial effluent. The AfDB describes the operation as a wastewater treatment and reuse project. The project is separate from PAQEE-RCC, another ONAS programme financed by the AfDB."
+    }
+  },
+  "analysis": {
+    "title": {
+      "fr": "La première tranche du PROREV associe 42 MWh de stockage à près de 13 MWc solaires",
+      "en": "PROREV's first phase pairs 42 MWh of storage with nearly 13 MWp of solar"
+    },
+    "body": {
+      "fr": "Le Groupe de la BAD a approuvé le 25 novembre 2026 la première tranche du PROREV, programme d'électrification rurale de la Mauritanie. La SOMELEC la met en œuvre. Elle doit raccorder environ 154 500 personnes dans 55 localités.\n\nLa tranche comprend près de 13 MWc de solaire, 42 MWh de stockage et environ 1 600 km de réseaux moyenne et basse tension. Le stockage équivaut à environ 3,2 heures de puissance crête (calcul Koridor, 42 MWh pour près de 13 MWc). Les MWc mesurent la puissance des panneaux en courant continu, pas celle des onduleurs : ce ratio donne un ordre de grandeur.\n\nUn stockage couplé au solaire sert en général à reporter la production de midi vers le soir, quand les ménages consomment le plus. La fiche ne dit pas si les centrales alimentent des mini-réseaux isolés ou si elles sont raccordées au réseau de la SOMELEC. Dans le premier cas, les batteries portent la charge de nuit ; dans le second, elles soutiennent surtout la tension en bout de ligne.\n\nRapportés aux 55 localités, les 1 600 km de réseau font environ 29 km par localité (calcul Koridor). Cela fait en moyenne environ 2 800 personnes à raccorder par localité (calcul Koridor). Des lignes longues pour des charges faibles posent deux questions : la chute de tension et le coût d'entretien par client raccordé.\n\nLa moyenne tension relie en général les localités au poste source, la basse tension dessert les foyers. La fiche Koridor ne donne pas le partage des 1 600 km entre les deux.\n\nLe premier risque d'exécution est la dispersion. Les 55 localités sont autant de points de raccordement à construire, à tester et à mettre en service. Ni le découpage en lots, ni les entreprises, ni la date de mise en service ne figurent dans la fiche.\n\nLe financement réunit trois bailleurs et deux devises. En dollars : 17,8 millions de dollars du FAD et 6 millions de dollars du Fonds vert pour le climat. En euros : 16,4 millions d'euros et un don de 1 million d'euros du Mécanisme de financement du Processus de Rome.\n\nKoridor n'additionne pas ces deux devises, et la BAD ne donne pas de coût total pour la tranche. Si les montants autres que le don sont des prêts remboursés sur des recettes en monnaie locale, la dette en dollars et en euros porte un risque de change.\n\nLe même jour, la BAD a accordé le prêt de Monastir Nord, en Tunisie. Le Mécanisme de financement du Processus de Rome figure aussi parmi les bailleurs de ce projet.\n\nÀ suivre : les premiers avis d'appel d'offres de la SOMELEC pour cette tranche, qui diront comment les 55 localités sont réparties en lots.",
+      "en": "The AfDB Group approved the first phase of PROREV, Mauritania's rural electrification programme, on 25 November 2026. SOMELEC is implementing it. The phase is to connect about 154,500 people in 55 localities.\n\nIt comprises nearly 13 MWp of solar, 42 MWh of storage and about 1,600 km of medium- and low-voltage networks. The storage equals about 3.2 hours of peak power (Koridor calculation, 42 MWh for nearly 13 MWp). MWp measure the DC power of the panels, not that of the inverters, so this ratio gives an order of magnitude.\n\nStorage paired with solar is generally used to shift midday output to the evening, when household demand is highest. The profile does not say whether the plants supply isolated mini-grids or are connected to the SOMELEC grid. In the first case, the batteries carry the night-time load; in the second, they mainly support voltage at the end of the line.\n\nSpread over the 55 localities, the 1,600 km of network works out at about 29 km per locality (Koridor calculation). That is on average about 2,800 people to be connected per locality (Koridor calculation). Long lines for small loads raise two questions: voltage drop and maintenance cost per connected customer.\n\nMedium voltage generally links localities to the primary substation, and low voltage serves households. The Koridor profile does not give the split of the 1,600 km between the two.\n\nThe first execution risk is dispersion. Each of the 55 localities is a connection point to be built, tested and commissioned. The profile gives no breakdown into lots, no contractors and no commissioning date.\n\nThe financing brings together three funders and two currencies. In dollars: $17.8 million from the ADF and $6 million from the Green Climate Fund. In euros: €16.4 million and a €1 million grant from the Rome Process Financing Facility.\n\nKoridor does not add the two currencies together, and the AfDB gives no total cost for the phase. If the amounts other than the grant are loans repaid from local-currency revenue, the dollar and euro debt carries a currency risk.\n\nOn the same day, the AfDB granted the Monastir North loan in Tunisia. The Rome Process Financing Facility is also among that project's funders.\n\nTo watch: SOMELEC's first tender notices for this phase, which will show how the 55 localities are divided into lots."
+    }
+  }
+}
