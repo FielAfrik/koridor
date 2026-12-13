@@ -10,7 +10,7 @@
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://afdb.africa-newsroom.com/press/the-african-development-fund-grants-guinea-nearly-26-million-in-additional-funding-to-develop-an-electricity-interconnection-with-mali": {
   "first_seen": "2026-11-01",
@@ -19,11 +19,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "interconnexion-guinee-mali-225kv"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://energie.gouv.tg/centrale-thermique-bifuel-de-120-mw-a-lome-le-ministere-consulte-les-acteurs-du-marche/": {
   "first_seen": "2026-11-01",
@@ -36,7 +36,7 @@
   "projects": [
    "centrale-gaz-togo"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://inspenet.com/en/news/senegal-gas-pipelines-530-million-expansion/": {
   "first_seen": "2026-11-01",
@@ -49,7 +49,7 @@
   "projects": [
    "reseau-gazier-senegal"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://presidence.gov.gn/vision-integree-du-transport-en-guinee-son-excellence-le-president-mamadi-doumbouya-voyage-a-bord-du-train-de-passagers-de-la-compagnie-du-transguineen-ctg/": {
   "first_seen": "2026-11-01",
@@ -62,7 +62,21 @@
   "projects": [
    "transguineen"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
+ },
+ "https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-18-novembre-2026": {
+  "first_seen": "2026-12-13",
+  "http": 200,
+  "state": "en ligne",
+  "wayback": "https://web.archive.org/web/20261204042842/https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-18-novembre-2026",
+  "wayback_date": "2026-12-04",
+  "attempts": 0,
+  "error": null,
+  "projects": [
+   "usine-dessalement-mamelles",
+   "port-ndayane"
+  ],
+  "last_check": "2026-12-13"
  },
  "https://riotintoguinee.com/en/media/press-release/simfer-advances-the-simandou-project-at-pace-reaching-new-operational-milestones/": {
   "first_seen": "2026-11-01",
@@ -75,7 +89,7 @@
   "projects": [
    "transguineen"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://sadcppdf.dbsa.org/press-releases/unlocking-durbans-potential-regional-gateway-sadc-trade": {
   "first_seen": "2026-11-01",
@@ -88,7 +102,7 @@
   "projects": [
    "terminal-point-durban"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://tcc-metrokin.com/fr/about-metrokin/project-overview/": {
   "first_seen": "2026-11-01",
@@ -101,7 +115,7 @@
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://tcc-metrokin.com/fr/about-metrokin/project-sponsors/": {
   "first_seen": "2026-11-01",
@@ -114,7 +128,7 @@
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/en/documents/aao-benin-travaux-curage-laval-bassin-pa2-jusquau-98107": {
   "first_seen": "2026-11-01",
@@ -123,11 +137,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "papc-assainissement-cotonou"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/en/documents/aoi-burkina-faso-travaux-rehabilitation-98555": {
   "first_seen": "2026-11-16",
@@ -135,12 +149,12 @@
   "state": "lecture automatique refusée",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
+  "attempts": 2,
   "error": "Wayback URLError",
   "projects": [
    "route-banfora-frontiere-ci"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/en/documents/aoi-cote-divoire-travaux-construction-troncon-97530": {
   "first_seen": "2026-11-01",
@@ -149,11 +163,24 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "route-zuenoula-mankono"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
+ },
+ "https://www.afdb.org/en/documents/aoi-tunisie-renouvellement-equipements-98722": {
+  "first_seen": "2026-12-13",
+  "http": 403,
+  "state": "lecture automatique refusée",
+  "wayback": "https://web.archive.org/web/20261213193811/https://www.afdb.org/en/documents/aoi-tunisie-renouvellement-equipements-98722",
+  "wayback_date": "2026-12-13",
+  "attempts": 0,
+  "error": null,
+  "projects": [
+   "paqee-rcc-tunisie"
+  ],
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/en/documents/ppm-guinee-projet-interconnexion-electrique-225-kv-98067": {
   "first_seen": "2026-11-01",
@@ -162,11 +189,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback HTTP 520",
+  "error": null,
   "projects": [
    "interconnexion-guinee-mali-225kv"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-kenya-accelerent-97716": {
   "first_seen": "2026-11-01",
@@ -179,20 +206,20 @@
   "projects": [
    "barrage-thwake"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/fr/news-and-events/press-releases/egypte-banque-africaine-developpement-investit-66-98134": {
   "first_seen": "2026-11-14",
   "http": 403,
   "state": "lecture automatique refusée",
-  "wayback": null,
-  "wayback_date": null,
+  "wayback": "https://web.archive.org/web/20261213192701/https://www.afdb.org/fr/news-and-events/press-releases/egypte-banque-africaine-developpement-investit-66-98134",
+  "wayback_date": "2026-12-13",
   "attempts": 2,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "solaire-dandara-egypte"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/fr/news-and-events/press-releases/nous-avons-reve-projet-sest-realise-centrale-98394": {
   "first_seen": "2026-11-16",
@@ -200,12 +227,12 @@
   "state": "lecture automatique refusée",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
+  "attempts": 2,
   "error": "Wayback URLError",
   "projects": [
    "centrale-gaz-atinkou"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/fr/news-and-events/press-releases/tanzanie-banque-africaine-developpement-signent-98247": {
   "first_seen": "2026-11-14",
@@ -213,15 +240,15 @@
   "state": "lecture automatique refusée",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 2,
+  "attempts": 3,
   "error": "Wayback URLError",
   "projects": [
    "sgr-tanzanie-tabora-kigoma"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
- "https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis_aoi_-_trvx_banfora_frt_rci_-version_finale.pdf": {
-  "first_seen": "2026-11-16",
+ "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-la-banque-africaine-de-developpement-accorde-un-financement-denviron-82-millions-deuros-pour-mieux-traiter-les-eaux-usees-reutiliser-dans-lagriculture-et-renforcer-la-resilience-climatique-67010": {
+  "first_seen": "2026-12-13",
   "http": 403,
   "state": "lecture automatique refusée",
   "wayback": null,
@@ -229,9 +256,35 @@
   "attempts": 1,
   "error": "Wayback URLError",
   "projects": [
+   "paqee-rcc-tunisie"
+  ],
+  "last_check": "2026-12-13"
+ },
+ "https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis26fr_68-2026.pdf": {
+  "first_seen": "2026-12-13",
+  "http": 403,
+  "state": "lecture automatique refusée",
+  "wayback": "https://web.archive.org/web/20261213193824/https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis26fr_68-2026.pdf",
+  "wayback_date": "2026-12-13",
+  "attempts": 0,
+  "error": null,
+  "projects": [
+   "paqee-rcc-tunisie"
+  ],
+  "last_check": "2026-12-13"
+ },
+ "https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis_aoi_-_trvx_banfora_frt_rci_-version_finale.pdf": {
+  "first_seen": "2026-11-16",
+  "http": 403,
+  "state": "lecture automatique refusée",
+  "wayback": "https://web.archive.org/web/20261213193346/https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis_aoi_-_trvx_banfora_frt_rci_-version_finale.pdf",
+  "wayback_date": "2026-12-13",
+  "attempts": 1,
+  "error": null,
+  "projects": [
    "route-banfora-frontiere-ci"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/sites/default/files/documents/project-related-procurement/avis_dappel_doffres_dao_travaux_zuenoula_-_mankono.pdf": {
   "first_seen": "2026-11-01",
@@ -244,20 +297,20 @@
   "projects": [
    "route-zuenoula-mankono"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afdb.org/sites/default/files/documents/projects-and-operations/p-z1-db0-234.doc.pdf": {
   "first_seen": "2026-11-16",
   "http": 403,
   "state": "lecture automatique refusée",
-  "wayback": null,
-  "wayback_date": null,
+  "wayback": "https://web.archive.org/web/20261213193129/https://www.afdb.org/sites/default/files/documents/projects-and-operations/p-z1-db0-234.doc.pdf",
+  "wayback_date": "2026-12-13",
   "attempts": 1,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "autoroute-abidjan-lagos"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.africa-energy.com/live-data/article/zambia-solarcentury-africa-and-alensy-win-epc-deal-globeleqs-kafue": {
   "first_seen": "2026-11-01",
@@ -270,7 +323,7 @@
   "projects": [
    "solaire-kafue"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.africa-energy.com/news-centre/article/zambiazimbabwe-kariba-dam-rehabilitation-nearing-completion": {
   "first_seen": "2026-11-01",
@@ -283,7 +336,7 @@
   "projects": [
    "barrage-kariba"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.africafc.org/news-and-insights/news/afc-announces-preferred-epc-contractors-for-zambia-lobito-railway-advancing-atlantic-trade-corridor-to-project-implementation": {
   "first_seen": "2026-11-01",
@@ -296,7 +349,7 @@
   "projects": [
    "chemin-de-fer-lobito-zambie"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.africafc.org/news-and-insights/news/kinshasas-mass-transit-system-to-be-rebuilt-by-africa-finance-corporation-and-trans-connexion-congo": {
   "first_seen": "2026-11-01",
@@ -309,7 +362,7 @@
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.africafc.org/news-and-insights/news/zambia-lobito-railway-moves-towards-financial-close-as-president-hichilema-meets-afc-leadership": {
   "first_seen": "2026-11-14",
@@ -322,12 +375,12 @@
   "projects": [
    "chemin-de-fer-lobito-zambie"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afrique-sur7.fr/centrale-solaire-de-tongon-mbengue": {
   "first_seen": "2026-11-01",
-  "http": 200,
-  "state": "en ligne",
+  "http": 403,
+  "state": "lecture automatique refusée",
   "wayback": "https://web.archive.org/web/20261102034910/https://www.afrique-sur7.fr/centrale-solaire-de-tongon-mbengue",
   "wayback_date": "2026-11-02",
   "attempts": 1,
@@ -335,12 +388,12 @@
   "projects": [
    "centrale-solaire-tongon"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.afrique-sur7.fr/reseau-gazier-du-senegal-348-milliards-gazoducs": {
   "first_seen": "2026-11-01",
-  "http": 200,
-  "state": "en ligne",
+  "http": 403,
+  "state": "lecture automatique refusée",
   "wayback": "https://web.archive.org/web/20261015192141/https://www.afrique-sur7.fr/reseau-gazier-du-senegal-348-milliards-gazoducs",
   "wayback_date": "2026-10-15",
   "attempts": 0,
@@ -348,7 +401,7 @@
   "projects": [
    "reseau-gazier-senegal"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites-industries/1810-142527-le-zimbabwe-prepare-le-projet-solaire-de-kariba-en-prevision-de-la-baisse-des-quotas-d-eau-pour-l-hydroelectricite": {
   "first_seen": "2026-11-01",
@@ -361,7 +414,7 @@
   "projects": [
    "barrage-kariba"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites-infrastructures/1410-142391-apres-le-voyage-inaugural-le-transguineen-doit-encore-franchir-des-etapes-avant-louverture-commerciale": {
   "first_seen": "2026-11-01",
@@ -374,7 +427,7 @@
   "projects": [
    "transguineen"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites-infrastructures/1410-142395-le-port-de-maputo-fait-draguer-son-chenal-dacces-pour-accueillir-des-navires-plus-larges": {
   "first_seen": "2026-11-01",
@@ -387,7 +440,7 @@
   "projects": [
    "port-maputo-dragage"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites-infrastructures/1410-142397-la-rdc-obtient-un-financement-de-877-millions-pour-le-projet-de-metro-de-kinshasa": {
   "first_seen": "2026-11-01",
@@ -400,7 +453,7 @@
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites-numerique/1610-142492-nigeria-l-ue-appuie-le-deploiement-de-la-fibre-optique-avec-une-subvention-de-14-millions-d-euros": {
   "first_seen": "2026-11-01",
@@ -413,7 +466,7 @@
   "projects": [
    "fibre-optique-nigeria"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.agenceecofin.com/actualites/1810-142520-le-senegal-veut-mobiliser-pres-de-600-millions-pour-etendre-son-reseau-gazier": {
   "first_seen": "2026-11-01",
@@ -426,7 +479,7 @@
   "projects": [
    "reseau-gazier-senegal"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.bii.co.uk/en/our-impact/investment/globeleq-kafue-solar-limited-investment-01/": {
   "first_seen": "2026-11-01",
@@ -435,11 +488,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "solaire-kafue"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.ecofinagency.com/news/0808-48000-cote-d-ivoire-backs-local-firm-for-58-5-mln-solar-plant-to-boost-energy-sovereignty": {
   "first_seen": "2026-11-01",
@@ -452,7 +505,7 @@
   "projects": [
    "centrale-solaire-tongon"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.ecowas.int/?p=129695": {
   "first_seen": "2026-11-16",
@@ -460,12 +513,12 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
+  "attempts": 2,
   "error": "Wayback URLError",
   "projects": [
    "autoroute-abidjan-lagos"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.eib.org/en/press/all/2021-138-330-millions-d-eur-de-l-equipe-europe-a-la-construction-de-la-nouvelle-ligne-electrique-de-225-kv-guinee-mali-qui-approvisionnera-en-energie-propre-et-abordable-des-millions-de-personnes-en-afrique-de-l-ouest": {
   "first_seen": "2026-11-01",
@@ -478,7 +531,7 @@
   "projects": [
    "interconnexion-guinee-mali-225kv"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.eib.org/en/press/all/2026-363-eib-provides-up-to-usd90-million-for-one-of-the-largest-solar-and-battery-projects-in-egypt-and-africa": {
   "first_seen": "2026-11-01",
@@ -491,7 +544,7 @@
   "projects": [
    "solaire-dandara-egypte"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.eib.org/en/projects/all/20160638": {
   "first_seen": "2026-11-01",
@@ -504,7 +557,7 @@
   "projects": [
    "interconnexion-guinee-mali-225kv"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.eib.org/en/projects/all/20250695": {
   "first_seen": "2026-11-01",
@@ -517,7 +570,7 @@
   "projects": [
    "solaire-dandara-egypte"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.eskom.co.za/eskom-green-launches-strategic-partner-selection-process-for-up-to-1-5gw-21gwh-of-tubatse-pumped-storage-scheme-set-to-be-south-africas-largest-energy-storage-system-ess-to-integrate-inc/": {
   "first_seen": "2026-11-01",
@@ -530,7 +583,7 @@
   "projects": [
    "step-tubatse"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.fmo.nl/project-detail/64121": {
   "first_seen": "2026-11-01",
@@ -543,7 +596,7 @@
   "projects": [
    "solaire-kafue"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.gouv.ci/actualite/energie-le-premier-ministre-robert-beugre-mambe-met-officiellement-en-service-la-centrale-thermique-datinkou-0319": {
   "first_seen": "2026-11-14",
@@ -551,12 +604,12 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 2,
-  "error": "Wayback HTTP 523",
+  "attempts": 3,
+  "error": "Wayback URLError",
   "projects": [
    "centrale-gaz-atinkou"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.heraldonline.co.zw/zra-slashes-kariba-water-allocation-for-2027/": {
   "first_seen": "2026-11-01",
@@ -565,11 +618,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "barrage-kariba"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.isdb.org/news/isdb-and-benin-strengthen-development-partnership-with-eu326-million-in-financing-agreements": {
   "first_seen": "2026-11-01",
@@ -582,7 +635,7 @@
   "projects": [
    "route-godomey-ouidah-hillacondji"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.isdb.org/news/isdb-and-cameroon-sign-eur-21235-million-financing-agreement-for-major-transport-project": {
   "first_seen": "2026-11-01",
@@ -595,7 +648,7 @@
   "projects": [
    "route-douala-bafoussam"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.linkedin.com/posts/african-development-bank_westafrica-activity-7524140364451078144-IEhj": {
   "first_seen": "2026-11-14",
@@ -615,13 +668,13 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback HTTP 523",
+  "error": null,
   "projects": [
    "centrale-solaire-tongon",
    "centrale-solaire-binguebougou",
    "centrale-solaire-katiola"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.linkedin.com/posts/ci-energies_cinergies-construireabrlaabrcaektedivoireabrelectrique-activity-7525456746799382529-C7RN": {
   "first_seen": "2026-11-16",
@@ -629,12 +682,12 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
+  "attempts": 2,
   "error": "Wayback URLError",
   "projects": [
    "centrale-biomasse-biovea"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.proparco.fr/fr/actualites/benin-proparco-et-ifc-soutiennent-axian-et-sika-pour-financer-62-mwc-de-nouvelles": {
   "first_seen": "2026-11-14",
@@ -642,25 +695,25 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 2,
+  "attempts": 3,
   "error": "Wayback URLError",
   "projects": [
    "centrales-solaires-axian-sika-benin"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.republiquetogolaise.tg/energies/1011-12479-togo-les-travaux-de-construction-de-56-mini-reseaux-solaires-programmes-en-2027": {
   "first_seen": "2026-11-16",
   "http": 200,
   "state": "en ligne",
-  "wayback": null,
-  "wayback_date": null,
+  "wayback": "https://web.archive.org/web/20261116020619/https://www.republiquetogolaise.tg/energies/1011-12479-togo-les-travaux-de-construction-de-56-mini-reseaux-solaires-programmes-en-2027",
+  "wayback_date": "2026-11-16",
   "attempts": 1,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "mini-reseaux-solaires-at2er-togo"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.republiquetogolaise.tg/gestion-publique/0211-12452-corridor-abidjan-lagos-le-togo-propose-des-mesures-d-acceleration": {
   "first_seen": "2026-11-14",
@@ -673,7 +726,7 @@
   "projects": [
    "autoroute-abidjan-lagos"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.republiquetogolaise.tg/social/1210-12369-assainissement-debut-du-creusement-du-micro-tunnelier-mawuse": {
   "first_seen": "2026-11-01",
@@ -686,7 +739,7 @@
   "projects": [
    "raine-assainissement-lome"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.republiquetogolaise.tg/social/1910-12400-protection-du-littoral-le-togo-renforce-ses-ouvrages-de-stabilisation": {
   "first_seen": "2026-11-01",
@@ -699,7 +752,7 @@
   "projects": [
    "waca-littoral-togo"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://www.scatec.com/en/scatec-secures-financing-for-the-first-phase-of-the-dandara-solar-and-bess-project-in-egypt/": {
   "first_seen": "2026-11-01",
@@ -712,7 +765,33 @@
   "projects": [
    "solaire-dandara-egypte"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
+ },
+ "https://www.sonelgaz.dz/fr/7327/lalgerie-et-la-cte-divoire-renforcent-leur-cooperation-dans-le-domaine-de-lenergie-travers-la-signature-de-trois-contrats-strategiques-entre-sonelgaz-international-et-la-societe-ivoirienne-denergie-ci-energie": {
+  "first_seen": "2026-12-13",
+  "http": 200,
+  "state": "en ligne",
+  "wayback": null,
+  "wayback_date": null,
+  "attempts": 1,
+  "error": "Wayback URLError",
+  "projects": [
+   "centrale-mobile-sonelgaz-ci-40mw"
+  ],
+  "last_check": "2026-12-13"
+ },
+ "https://www.sonelgaz.dz/media/file/11234/communiquen30_6afdab6d799205.00945322.pdf": {
+  "first_seen": "2026-12-13",
+  "http": 200,
+  "state": "en ligne",
+  "wayback": null,
+  "wayback_date": null,
+  "attempts": 1,
+  "error": "Wayback URLError",
+  "projects": [
+   "centrale-mobile-sonelgaz-ci-40mw"
+  ],
+  "last_check": "2026-12-13"
  },
  "https://www.zambezira.org/media-centre/news/kariba-dam-spillway-rehabilitation-passes-critical-milestone-project-eyes": {
   "first_seen": "2026-11-01",
@@ -725,7 +804,7 @@
   "projects": [
    "barrage-kariba"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://x.com/EPRA_KE/status/2120141468509642994": {
   "first_seen": "2026-11-16",
@@ -733,12 +812,12 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
-  "error": "Wayback HTTP 523",
+  "attempts": 2,
+  "error": "Wayback URLError",
   "projects": [
    "stockage-glp-asharami-mombasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://x.com/KETRACO1/status/2114782007502790830": {
   "first_seen": "2026-11-01",
@@ -747,11 +826,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "ligne-kitui-wote-132kv"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://x.com/TM_Officiel/status/2116110249975296171": {
   "first_seen": "2026-11-01",
@@ -760,11 +839,11 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback URLError",
+  "error": null,
   "projects": [
    "port-tanger-med-3"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://x.com/afreximbank/status/2121223762200691150": {
   "first_seen": "2026-11-16",
@@ -772,12 +851,12 @@
   "state": "en ligne",
   "wayback": null,
   "wayback_date": null,
-  "attempts": 1,
-  "error": "Wayback HTTP 523",
+  "attempts": 2,
+  "error": "Wayback URLError",
   "projects": [
    "chantier-naval-shiprite-takoradi"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  },
  "https://x.com/africa_finance/status/2112180048497463486": {
   "first_seen": "2026-11-01",
@@ -786,10 +865,10 @@
   "wayback": null,
   "wayback_date": null,
   "attempts": 3,
-  "error": "Wayback HTTP 523",
+  "error": null,
   "projects": [
    "metro-kinshasa"
   ],
-  "last_check": "2026-11-16"
+  "last_check": "2026-12-13"
  }
 }
