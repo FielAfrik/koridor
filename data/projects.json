@@ -143,32 +143,39 @@
     "stage": 2,
     "status": "à vérifier",
     "summary": {
-      "fr": "Le projet solaire de Globeleq à Kafue, en Zambie, comprend deux centrales de 20 MWac et une ligne 33 kV de 4,5 km. Le FMO et British International Investment (BII) ont engagé leur financement en décembre 2025. Le prêt senior décrit par le FMO s'élève à 20,4 millions de dollars.",
-      "en": "Globeleq's solar project at Kafue, Zambia, comprises two 20 MWac plants and a 4.5 km 33 kV line. FMO and British International Investment (BII) committed their financing in December 2025. The senior loan described by FMO amounts to $20.4 million."
+      "fr": "Le projet solaire de Globeleq à Kafue, en Zambie, compte deux centrales de 20 MWac (56 MWc au total) et une ligne 33 kV. Globeleq a annoncé le bouclage financier le 30 septembre 2026 : selon l'entreprise, le FMO et BII apportent 52,1 millions de dollars. BII fait état de son côté d'un paquet de dette de 50 millions de dollars. Solarcentury Africa est l'entreprise EPC, en consortium avec Alensy Energy Solutions Zambia.",
+      "en": "Globeleq's solar project at Kafue, Zambia, comprises two 20 MWac plants (56 MWp in total) and a 33 kV line. Globeleq announced financial close on 30 September 2026: according to the company, FMO and BII are providing $52.1 million. BII, for its part, reports a $50 million debt package. Solarcentury Africa is the EPC contractor, in consortium with Alensy Energy Solutions Zambia."
     },
     "capacity": {"fr": "56 MWc (2 × 20 MWac)", "en": "56 MWp (2 × 20 MWac)"},
-    "cost": {"amount": 20.4, "currency": "USD", "unit": "millions", "note": {"fr": "Prêt senior décrit par le FMO, pas le coût total du projet. BII annonce 23,7 millions de dollars (23,66 dans ses données) dans un paquet de dette de 50 millions de dollars.", "en": "Senior loan described by FMO, not the total project cost. BII reports $23.7 million (23.66 in its data) within a $50 million debt package."}},
+    "cost": {"amount": 20.4, "currency": "USD", "unit": "millions", "note": {"fr": "Prêt senior décrit par le FMO, pas le coût total du projet. BII annonce 23,7 millions de dollars (23,66 dans ses données) dans un paquet de dette de 50 millions de dollars. Globeleq donne de son côté 52,1 millions de dollars du FMO et de BII : 24,5 millions pour BII, 27,6 millions pour le FMO.", "en": "Senior loan described by FMO, not the total project cost. BII reports $23.7 million (23.66 in its data) within a $50 million debt package. Globeleq, for its part, gives $52.1 million from FMO and BII: $24.5 million from BII and $27.6 million from FMO."}},
     "owner": ["Globeleq"],
     "lenders": ["FMO", "British International Investment"],
-    "contractors": [],
+    "contractors": ["Solarcentury Africa", "Alensy Energy Solutions Zambia"],
     "target_date": null,
     "milestones": [
       {
-        "date": "2026-10",
+        "date": "2026-09-30",
+        "type": "financement",
+        "text": {"fr": "Le 30 septembre 2026, Globeleq annonce le bouclage financier de Kafue Solar, d'une capacité de 40 MWac (56 MWc). Selon Globeleq, le FMO et BII apportent 52,1 millions de dollars : 24,5 millions pour BII et 27,6 millions pour le FMO. L'électricité sera vendue à ZESCO dans le cadre d'un contrat de 25 ans.", "en": "On 30 September 2026, Globeleq announces financial close for Kafue Solar, with a capacity of 40 MWac (56 MWp). According to Globeleq, FMO and BII provide $52.1 million: $24.5 million from BII and $27.6 million from FMO. The electricity will be sold to ZESCO under a 25-year contract."},
+        "confidence": "confirmé",
+        "sources": [{"url": "https://globeleq.com/globeleq-reaches-financial-close-on-kafue-solar-in-zambia/", "publisher": "Globeleq", "title": "Globeleq reaches financial close on Kafue Solar in Zambia", "published": "2026-09-30", "tier": "A"}]
+      },
+      {
+        "date": "2026-09-30",
         "type": "attribution",
-        "text": {"fr": "Attribution du contrat EPC à Solarcentury Africa et Alensy.", "en": "EPC contract awarded to Solarcentury Africa and Alensy."},
-        "confidence": "à confirmer",
-        "sources": [{"url": "https://www.africa-energy.com/live-data/article/zambia-solarcentury-africa-and-alensy-win-epc-deal-globeleqs-kafue", "publisher": "African Energy", "title": "Zambia: Solarcentury Africa and Alensy win EPC deal for Globeleq's Kafue", "published": null, "tier": "B"}]
+        "text": {"fr": "Le 30 septembre 2026, Globeleq annonce que Solarcentury Africa est l'entreprise EPC du projet, en consortium avec Alensy Energy Solutions Zambia.", "en": "On 30 September 2026, Globeleq announces that Solarcentury Africa is the project's EPC contractor, in consortium with Alensy Energy Solutions Zambia."},
+        "confidence": "confirmé",
+        "sources": [{"url": "https://globeleq.com/globeleq-reaches-financial-close-on-kafue-solar-in-zambia/", "publisher": "Globeleq", "title": "Globeleq reaches financial close on Kafue Solar in Zambia", "published": "2026-09-30", "tier": "A"}]
       },
       {
         "date": "2025-12-22",
         "type": "financement",
-        "text": {"fr": "Le FMO et BII financent Globeleq Kafue Solar : deux centrales de 20 MWac et une ligne 33 kV de 4,5 km. Le prêt senior décrit par le FMO s'élève à 20,4 millions de dollars.", "en": "FMO and BII finance Globeleq Kafue Solar: two 20 MWac plants and a 4.5 km 33 kV line. The senior loan described by FMO amounts to $20.4 million."},
+        "text": {"fr": "Le FMO et BII financent Globeleq Kafue Solar : deux centrales de 20 MWac et une ligne 33 kV. Le prêt senior décrit par le FMO s'élève à 20,4 millions de dollars.", "en": "FMO and BII finance Globeleq Kafue Solar: two 20 MWac plants and a 33 kV line. The senior loan described by FMO amounts to $20.4 million."},
         "confidence": "confirmé",
         "sources": [{"url": "https://www.fmo.nl/project-detail/64121", "publisher": "FMO", "title": "Project detail - Globeleq Kafue Solar Limited (64121)", "published": "2024-10-14", "tier": "A"}, {"url": "https://www.bii.co.uk/en/our-impact/investment/globeleq-kafue-solar-limited-investment-01/", "publisher": "British International Investment", "title": "Globeleq Kafue Solar Limited", "published": "2026-09", "tier": "A"}]
       }
     ],
-    "updated": "2026-11-02",
+    "updated": "2026-12-21",
     "corrections": [
       {
         "date": "2026-11-02",
@@ -1055,16 +1062,23 @@
     },
     "country": "SN",
     "sector": "eau",
-    "stage": 3,
+    "stage": 4,
     "status": "publié",
-    "summary": {"fr": "L'usine de dessalement d'eau de mer des Mamelles, au Sénégal, sera inaugurée par le président de la République le 3 décembre 2026. Le communiqué du Conseil des ministres du 18 novembre 2026 annonce cette date. Il ne donne ni la capacité de l'usine, ni son coût, ni ses bailleurs.", "en": "The Mamelles seawater desalination plant in Senegal will be inaugurated by the President on 3 December 2026. The Council of Ministers statement of 18 November 2026 announces this date. It gives no capacity, cost or lenders for the plant."},
-    "capacity": null,
-    "cost": null,
+    "summary": {"fr": "L'usine de dessalement d'eau de mer des Mamelles, au Sénégal, a été inaugurée par le président de la République le 3 décembre 2026. Selon la présidence, sa capacité est de 50 000 m³/j par osmose inverse, extensible à 100 000 m³/j. Le Japon la finance à hauteur de 137 milliards de francs CFA, via la JICA.", "en": "The Mamelles seawater desalination plant in Senegal was inaugurated by the President on 3 December 2026. According to the Presidency, its reverse-osmosis capacity is 50,000 m³/day, expandable to 100,000 m³/day. Japan is financing it with 137 billion CFA francs, through JICA."},
+    "capacity": {"fr": "50 000 m³/j, extensible à 100 000 m³/j", "en": "50,000 m³/day, expandable to 100,000 m³/day"},
+    "cost": {"amount": 137, "currency": "XOF", "unit": "milliards", "note": {"fr": "Financement japonais apporté via la JICA, selon la présidence de la République ; pas forcément le coût total de l'usine.", "en": "Japanese financing provided through JICA, according to the Presidency; not necessarily the plant's total cost."}},
     "owner": null,
-    "lenders": null,
+    "lenders": [{"fr": "Agence japonaise de coopération internationale (JICA)", "en": "Japan International Cooperation Agency (JICA)"}],
     "contractors": null,
     "target_date": null,
     "milestones": [
+      {
+        "date": "2026-12-03",
+        "type": "mise-en-service",
+        "text": {"fr": "Le 3 décembre 2026, le président de la République inaugure l'usine de dessalement des Mamelles. Selon la présidence, sa capacité est de 50 000 m³/j par osmose inverse, extensible à 100 000 m³/j. Le Japon la finance à hauteur de 137 milliards de francs CFA, via la JICA.", "en": "On 3 December 2026, the President inaugurates the Mamelles desalination plant. According to the Presidency, its reverse-osmosis capacity is 50,000 m³/day, expandable to 100,000 m³/day. Japan is financing it with 137 billion CFA francs, through JICA."},
+        "confidence": "confirmé",
+        "sources": [{"url": "https://www.presidence.sn/en/actualites/president-bassirou-diomaye-faye-commissions-the-mamelles-desalination-plant-senegals-first", "publisher": {"fr": "Présidence de la République du Sénégal", "en": "Presidency of the Republic of Senegal"}, "title": "President Bassirou Diomaye Faye commissions the Mamelles desalination plant, Senegal's first", "published": "2026-12-03", "tier": "A"}]
+      },
       {
         "date": "2026-11-18",
         "type": "annonce",
@@ -1087,7 +1101,7 @@
         ]
       }
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-21"
   },
   {
     "id": "port-ndayane",
@@ -1654,5 +1668,402 @@
       }
     ],
     "updated": "2026-11-30"
+  },
+  {
+    "id": "ligne-ferroviaire-tunis-bizerte",
+    "name": {
+      "fr": "Réhabilitation de la ligne ferroviaire Tunis–Bizerte",
+      "en": "Tunis–Bizerte railway line rehabilitation"
+    },
+    "country": "TN",
+    "sector": "transport",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "La Société nationale des chemins de fer tunisiens (SNCFT) doit réhabiliter la ligne ferroviaire Tunis–Bizerte, longue de 90,5 km. Le 11 décembre 2026, la BAD a accordé à la Tunisie un prêt de 154 millions d'euros pour la première tranche de la réhabilitation. La SNCFT doit mettre en œuvre le projet de 2027 à 2031.", "en": "The Tunisian National Railway Company (SNCFT) is to rehabilitate the 90.5 km Tunis–Bizerte railway line. On 11 December 2026, the AfDB granted Tunisia a €154 million loan for the first phase of the rehabilitation. SNCFT is to implement the project from 2027 to 2031."},
+    "capacity": {
+      "fr": "90,5 km",
+      "en": "90.5 km"
+    },
+    "cost": {
+      "amount": 154,
+      "currency": "EUR",
+      "unit": "millions",
+      "note": {
+        "fr": "Prêt de la BAD pour la première tranche, pas le coût total du projet.",
+        "en": "AfDB loan for the first phase, not the total project cost."
+      }
+    },
+    "owner": [
+      {
+        "fr": "Société nationale des chemins de fer tunisiens (SNCFT)",
+        "en": "Tunisian National Railway Company (SNCFT)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-11",
+        "type": "financement",
+        "text": {
+          "fr": "Le 11 décembre 2026, le conseil d'administration de la BAD accorde à la Tunisie un prêt de 154 millions d'euros. Il finance la première tranche de la réhabilitation de la ligne Tunis–Bizerte (90,5 km). La SNCFT doit mettre en œuvre le projet de 2027 à 2031.",
+          "en": "On 11 December 2026, the AfDB Board of Directors grants Tunisia a €154 million loan. It finances the first phase of the rehabilitation of the Tunis–Bizerte line (90.5 km). SNCFT is to implement the project from 2027 to 2031."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-investit-99394",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Tunisie : la Banque africaine de développement investit 154 millions d'euros pour moderniser la ligne ferroviaire Tunis–Bizerte",
+            "published": "2026-12-14",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "desert-to-power-nigeria-phase-1",
+    "name": {
+      "fr": "Programme Desert to Power au Nigeria, phase 1",
+      "en": "Desert to Power programme in Nigeria, phase 1"
+    },
+    "country": "NG",
+    "sector": "energie",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "La phase 1 du programme Desert to Power, au Nigeria, est mise en œuvre par l'Agence nigériane d'électrification rurale. Le 15 décembre 2026, la BAD a accordé au pays un prêt de 400 millions de dollars pour cette phase. La BAD veut aussi mobiliser environ 450 millions de dollars de capitaux privés et en monnaie locale, non acquis à ce jour.", "en": "Phase 1 of the Desert to Power programme in Nigeria is being implemented by Nigeria's Rural Electrification Agency. On 15 December 2026, the AfDB granted the country a $400 million loan for this phase. The AfDB also aims to mobilise about $450 million in private and local-currency capital, which has not been secured to date."},
+    "capacity": null,
+    "cost": {
+      "amount": 400,
+      "currency": "USD",
+      "unit": "millions",
+      "note": {
+        "fr": "Prêt de la BAD, pas le coût total du programme. La BAD vise aussi à mobiliser environ 450 millions de dollars de capitaux privés et en monnaie locale : un objectif, pas un financement acquis.",
+        "en": "AfDB loan, not the total programme cost. The AfDB also aims to mobilise about $450 million in private and local-currency capital: a target, not secured financing."
+      }
+    },
+    "owner": [
+      {
+        "fr": "Agence nigériane d'électrification rurale",
+        "en": "Rural Electrification Agency (Nigeria)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-15",
+        "type": "financement",
+        "text": {"fr": "Le 15 décembre 2026, la BAD accorde au Nigeria un prêt de 400 millions de dollars pour la phase 1 de Desert to Power. L'Agence nigériane d'électrification rurale met en œuvre le programme.", "en": "On 15 December 2026, the AfDB grants Nigeria a $400 million loan for phase 1 of Desert to Power. Nigeria's Rural Electrification Agency is implementing the programme."},
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/press-releases/nigeria-bad-accorde-pret-400-millions-dollars-99465",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Nigeria : la BAD accorde un prêt de 400 millions de dollars pour raccorder 7,5 millions de personnes à l'électricité",
+            "published": "2026-12-16",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "energy-valley-egypte",
+    "name": {
+      "fr": "Projet solaire et de stockage Energy Valley",
+      "en": "Energy Valley solar and storage project"
+    },
+    "country": "EG",
+    "sector": "energie",
+    "stage": 2,
+    "status": "publié",
+    "summary": {"fr": "Le projet Energy Valley réunit 1,7 GW de solaire et 3 935 MWh de stockage à Minya, Abu Qir et Nagaa Hammadi, en Égypte. Le 16 décembre 2026, la BAD a annoncé jusqu'à 100 millions de dollars, dont 20 millions du Fonds pour les technologies propres. La BAD estime le coût total à 1,65 milliard de dollars. L'électricité sera vendue à EETC pendant 25 ans.", "en": "The Energy Valley project combines 1.7 GW of solar and 3,935 MWh of storage at Minya, Abu Qir and Nagaa Hammadi, in Egypt. On 16 December 2026, the AfDB announced up to $100 million, including $20 million from the Clean Technology Fund. The AfDB estimates the total cost at $1.65 billion. The electricity will be sold to EETC for 25 years."},
+    "capacity": {
+      "fr": "1,7 GW de solaire et 3 935 MWh de stockage, sur trois sites",
+      "en": "1.7 GW of solar and 3,935 MWh of storage, across three sites"
+    },
+    "cost": {
+      "amount": 100,
+      "currency": "USD",
+      "unit": "millions",
+      "note": {
+        "fr": "Jusqu'à 100 millions de dollars de la BAD : prêt senior de 80 millions et 20 millions du Fonds pour les technologies propres. Pas le coût total du projet, estimé par la BAD à 1,65 milliard de dollars.",
+        "en": "Up to $100 million from the AfDB: an $80 million senior loan and $20 million from the Clean Technology Fund. Not the total project cost, which the AfDB estimates at $1.65 billion."
+      }
+    },
+    "owner": null,
+    "lenders": [
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      },
+      {
+        "fr": "Fonds pour les technologies propres (CTF)",
+        "en": "Clean Technology Fund (CTF)"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-16",
+        "type": "financement",
+        "text": {
+          "fr": "Le 16 décembre 2026, la BAD annonce jusqu'à 100 millions de dollars pour Energy Valley. Ce montant réunit un prêt senior de 80 millions et 20 millions du Fonds pour les technologies propres. Le projet associe 1,7 GW de solaire et 3 935 MWh de stockage à Minya, Abu Qir et Nagaa Hammadi. Son coût total est estimé à 1,65 milliard de dollars, et l'électricité sera vendue à EETC pendant 25 ans.",
+          "en": "On 16 December 2026, the AfDB announces up to $100 million for Energy Valley. The amount comprises an $80 million senior loan and $20 million from the Clean Technology Fund. The project pairs 1.7 GW of solar with 3,935 MWh of storage at Minya, Abu Qir and Nagaa Hammadi. Its total cost is estimated at $1.65 billion, and the electricity will be sold to EETC for 25 years."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/press-releases/egypte-banque-africaine-developpement-mobilise-100-99458",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Égypte : la Banque africaine de développement mobilise 100 millions de dollars pour le projet solaire « Energy Valley »",
+            "published": "2026-12-16",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "route-edea-kribi-parzik",
+    "name": {
+      "fr": "Reconstruction de la route Edéa–Kribi (PARZIK)",
+      "en": "Edéa–Kribi road reconstruction (PARZIK)"
+    },
+    "country": "CM",
+    "sector": "transport",
+    "stage": 3,
+    "status": "publié",
+    "summary": {"fr": "La route Edéa–Kribi, au Cameroun, est reconstruite sur environ 110 km, en deux lots, dans le cadre du PARZIK. Le ministre des Travaux publics a lancé les travaux le 30 novembre 2026 à Edéa. La BAD finance le projet à hauteur de 101 milliards de francs CFA. Le lot 1 (57 km) est confié à China First Highway Engineering Company pour 43,81 milliards de francs CFA et 24 mois.", "en": "The Edéa–Kribi road in Cameroon is being rebuilt over about 110 km, in two lots, under PARZIK. The Minister of Public Works launched the works on 30 November 2026 in Edéa. The AfDB is financing the project with 101 billion CFA francs. Lot 1 (57 km) has been awarded to China First Highway Engineering Company for 43.81 billion CFA francs and 24 months."},
+    "capacity": {
+      "fr": "environ 110 km, en deux lots",
+      "en": "about 110 km, in two lots"
+    },
+    "cost": {
+      "amount": 101,
+      "currency": "XAF",
+      "unit": "milliards",
+      "note": {
+        "fr": "Financement de la BAD dans le cadre du PARZIK (environ 154 millions d'euros selon la BAD), pas forcément le coût total. Le lot 1 (57 km) est attribué pour 43,81 milliards de francs CFA.",
+        "en": "AfDB financing under PARZIK (about €154 million according to the AfDB), not necessarily the total cost. Lot 1 (57 km) is awarded for 43.81 billion CFA francs."
+      }
+    },
+    "owner": null,
+    "lenders": [
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      }
+    ],
+    "contractors": [
+      "China First Highway Engineering Company"
+    ],
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-30",
+        "type": "travaux",
+        "text": {
+          "fr": "Le 30 novembre 2026 à Edéa, le ministre des Travaux publics lance la reconstruction de la route Edéa–Kribi, environ 110 km en deux lots. La BAD la finance à hauteur de 101 milliards de francs CFA. Le lot 1 (57 km, 43,81 milliards de francs CFA) est confié à China First Highway Engineering Company pour 24 mois.",
+          "en": "On 30 November 2026 in Edéa, the Minister of Public Works launches the reconstruction of the Edéa–Kribi road, about 110 km in two lots. The AfDB is financing it with 101 billion CFA francs. Lot 1 (57 km, 43.81 billion CFA francs) is awarded to China First Highway Engineering Company for 24 months."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/cameroun-154-millions-deuros-bad-desenclaver-port-99462",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Cameroun : 154 millions d'euros de la BAD pour désenclaver le port de Kribi",
+            "published": "2026-12-16",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "dorsale-transsaharienne-fibre-tchad",
+    "name": {
+      "fr": "Dorsale transsaharienne à fibre optique, section tchadienne",
+      "en": "Trans-Saharan fibre optic backbone, Chad section"
+    },
+    "country": "TD",
+    "sector": "numerique",
+    "stage": 3,
+    "status": "publié",
+    "summary": {"fr": "La section tchadienne de la Dorsale transsaharienne compte 559 km de fibre optique. La réception technique provisoire des travaux a eu lieu le 2 décembre 2026 à Ngouri. Le groupement CGPS SA/Loryne SA les a réalisés, avec un don de 29,8 millions d'euros de l'Union européenne administré par la BAD. La réception définitive et le transfert au concessionnaire doivent précéder l'exploitation.", "en": "The Chad section of the Trans-Saharan Backbone comprises 559 km of fibre optic cable. Provisional technical acceptance of the works took place on 2 December 2026 in Ngouri. The CGPS SA/Loryne SA consortium carried them out, with a €29.8 million European Union grant administered by the AfDB. Final acceptance and handover to the concession holder must come before operation."},
+    "capacity": {
+      "fr": "559 km de fibre optique",
+      "en": "559 km of fibre optic cable"
+    },
+    "cost": {
+      "amount": 29.8,
+      "currency": "EUR",
+      "unit": "millions",
+      "note": {
+        "fr": "Don de l'Union européenne administré par la BAD ; pas forcément le coût total de la section tchadienne.",
+        "en": "European Union grant administered by the AfDB; not necessarily the total cost of the Chad section."
+      }
+    },
+    "owner": null,
+    "lenders": [
+      {
+        "fr": "Union européenne",
+        "en": "European Union"
+      }
+    ],
+    "contractors": [
+      "CGPS SA",
+      "Loryne SA"
+    ],
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-02",
+        "type": "travaux",
+        "text": {
+          "fr": "Le 2 décembre 2026 à Ngouri, les 559 km de fibre optique de la section tchadienne font l'objet d'une réception technique provisoire. Le groupement CGPS SA/Loryne SA a réalisé les travaux, financés par un don de 29,8 millions d'euros de l'UE administré par la BAD. La réception définitive et le transfert au concessionnaire doivent précéder l'exploitation.",
+          "en": "On 2 December 2026 in Ngouri, the 559 km of fibre optic cable on the Chad section receive provisional technical acceptance. The CGPS SA/Loryne SA consortium carried out the works, financed by a €29.8 million EU grant administered by the AfDB. Final acceptance and handover to the concession holder must come before operation."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.afdb.org/fr/news-and-events/dorsale-transsaharienne-tchad-franchit-cap-99390",
+            "publisher": {
+              "fr": "Banque africaine de développement",
+              "en": "African Development Bank"
+            },
+            "title": "Dorsale transsaharienne : le Tchad franchit un cap vers l'interconnexion régionale",
+            "published": "2026-12-14",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "ligne-161kv-legbassito-notse-kpalime",
+    "name": {
+      "fr": "Ligne 161 kV Légbassito–Notsè–Kpalimé",
+      "en": "Légbassito–Notsè–Kpalimé 161 kV line"
+    },
+    "country": "TG",
+    "sector": "energie",
+    "stage": 1,
+    "status": "publié",
+    "summary": {"fr": "Le Togo prépare la construction de la ligne 161 kV Légbassito–Notsè–Kpalimé et de ses postes. Le 25 novembre 2026, le pays a émis un appel d'offres international en deux lots, financé par le crédit IDA-75540 du projet IDEA. Les offres sont attendues le 27 janvier 2027. Aucun montant de marché n'est publié.", "en": "Togo is preparing to build the Légbassito–Notsè–Kpalimé 161 kV line and its substations. On 25 November 2026, the country issued an international tender in two lots, financed by IDA credit 75540 under the IDEA project. Bids are due on 27 January 2027. No contract amount has been published."},
+    "capacity": "161 kV",
+    "cost": null,
+    "owner": [
+      {
+        "fr": "Ministère délégué chargé de l'Énergie et des Ressources minières (Togo)",
+        "en": "Ministry Delegate for Energy and Mining Resources (Togo)"
+      }
+    ],
+    "lenders": [
+      {
+        "fr": "Banque mondiale (IDA)",
+        "en": "World Bank (IDA)"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-11-25",
+        "type": "appel-d-offres",
+        "text": {
+          "fr": "Le 25 novembre 2026, le Togo émet l'appel d'offres international n° 004/MEVS/MDERM/CAB/PRMP/IDEA/2026 pour la ligne 161 kV Légbassito–Notsè–Kpalimé et ses postes, en deux lots. Le marché est financé par le crédit IDA-75540 du projet IDEA. Les offres sont attendues le 27 janvier 2027.",
+          "en": "On 25 November 2026, Togo issues international tender No. 004/MEVS/MDERM/CAB/PRMP/IDEA/2026 for the Légbassito–Notsè–Kpalimé 161 kV line and its substations, in two lots. The contract is financed by IDA credit 75540 under the IDEA project. Bids are due on 27 January 2027."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://energie.gouv.tg/avis-dappel-doffres-equipements-travaux-de-construction-de-la-ligne-161-kv-legbassito-notse-kpalime/",
+            "publisher": {
+              "fr": "Ministère des Mines et des Énergies (Togo)",
+              "en": "Ministry of Mines and Energy (Togo)"
+            },
+            "title": "Avis d'Appel d'Offres Equipements : Travaux de construction de la ligne 161 kV LEGBASSITO – NOTSE – KPALIME",
+            "published": "2026-12-04",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "id": "dessalement-grande-cote-senegal",
+    "name": {
+      "fr": "Projet de dessalement de la Grande Côte",
+      "en": "Grande Côte desalination project"
+    },
+    "country": "SN",
+    "sector": "eau",
+    "stage": 0,
+    "status": "publié",
+    "summary": {"fr": "Selon la présidence sénégalaise, le projet de dessalement de la Grande Côte figure dans le Pacte présidentiel sur l'eau, signé le 3 décembre 2026. L'usine doit être alimentée par une centrale solaire de 300 MWc. Aucune capacité d'eau, aucun coût ni calendrier n'est publié.", "en": "According to Senegal's Presidency, the Grande Côte desalination project is part of the Presidential Water Pact, signed on 3 December 2026. The plant is to be powered by a 300 MWp solar power plant. No water capacity, cost or timetable has been published."},
+    "capacity": null,
+    "cost": null,
+    "owner": null,
+    "lenders": null,
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-03",
+        "type": "annonce",
+        "text": {
+          "fr": "Selon la présidence, le Pacte présidentiel sur l'eau, signé le 3 décembre 2026, s'appuie notamment sur le projet de dessalement de la Grande Côte. L'usine doit être alimentée par une centrale solaire de 300 MWc. Aucune capacité d'eau, aucun coût ni calendrier n'est publié.",
+          "en": "According to the Presidency, the Presidential Water Pact signed on 3 December 2026 relies in particular on the Grande Côte desalination project. The plant is to be powered by a 300 MWp solar power plant. No water capacity, cost or timetable has been published."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.presidence.sn/en/actualites/president-bassirou-diomaye-faye-commissions-the-mamelles-desalination-plant-senegals-first",
+            "publisher": {
+              "fr": "Présidence de la République du Sénégal",
+              "en": "Presidency of the Republic of Senegal"
+            },
+            "title": "President Bassirou Diomaye Faye commissions the Mamelles desalination plant, Senegal's first",
+            "published": "2026-12-03",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-21"
   }
 ]
