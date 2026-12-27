@@ -2065,5 +2065,73 @@
       }
     ],
     "updated": "2026-12-21"
+  },
+  {
+    "id": "stockage-batteries-eskom-distribution",
+    "name": {
+      "fr": "Projet de stockage d'énergie par batteries d'Eskom",
+      "en": "Eskom Battery Energy Storage Project"
+    },
+    "country": "ZA",
+    "sector": "energie",
+    "stage": 2,
+    "status": "publié",
+    "summary": {
+      "fr": "Eskom prévoit 360 MW de batteries, soit environ 1 440 MWh, dans des postes de distribution. Ces postes sont situés au Cap-Occidental, au Cap-Nord, au Cap-Oriental et au KwaZulu-Natal. La Nouvelle banque de développement (NDB) prête 1 400 millions de rands et a annoncé le 23 décembre 2026 le début du décaissement. La NDB cite aussi la BIRD, la BAD et des fonds propres d'Eskom, sans montants.",
+      "en": "Eskom plans 360 MW of batteries, or about 1,440 MWh, at distribution substations. The substations are in the Western Cape, Northern Cape, Eastern Cape and KwaZulu-Natal. The New Development Bank (NDB) is lending 1,400 million rand and announced on 23 December 2026 that disbursement had begun. The NDB also cites the IBRD, the AfDB and Eskom's own funds, without amounts."
+    },
+    "capacity": {
+      "fr": "360 MW (environ 1 440 MWh)",
+      "en": "360 MW (approximately 1,440 MWh)"
+    },
+    "cost": {
+      "amount": 1400,
+      "currency": "ZAR",
+      "unit": "millions",
+      "note": {
+        "fr": "Prêt de la Nouvelle banque de développement (NDB), pas le coût total du projet. La NDB cite aussi la BIRD, la BAD et des fonds propres d'Eskom, sans montants.",
+        "en": "New Development Bank (NDB) loan, not the total project cost. The NDB also cites the IBRD, the AfDB and Eskom's own funds, without amounts."
+      }
+    },
+    "owner": [
+      "Eskom Holdings"
+    ],
+    "lenders": [
+      {
+        "fr": "Nouvelle banque de développement (NDB)",
+        "en": "New Development Bank (NDB)"
+      },
+      {
+        "fr": "Banque mondiale (BIRD)",
+        "en": "World Bank (IBRD)"
+      },
+      {
+        "fr": "Banque africaine de développement",
+        "en": "African Development Bank"
+      }
+    ],
+    "contractors": null,
+    "target_date": null,
+    "milestones": [
+      {
+        "date": "2026-12-23",
+        "type": "financement",
+        "text": {
+          "fr": "Le 23 décembre 2026, la NDB annonce le début du décaissement de son prêt de 1 400 millions de rands à Eskom.",
+          "en": "On 23 December 2026, the NDB announces that it has begun disbursing its 1,400 million rand loan to Eskom."
+        },
+        "confidence": "confirmé",
+        "sources": [
+          {
+            "url": "https://www.ndb.int/news/new-development-banks-financing-supports-battery-energy-storage-project-in-south-africa/",
+            "publisher": "New Development Bank",
+            "title": "New Development Bank's financing supports Battery Energy Storage Project in South Africa",
+            "published": "2026-12-23",
+            "tier": "A"
+          }
+        ]
+      }
+    ],
+    "updated": "2026-12-28"
   }
 ]

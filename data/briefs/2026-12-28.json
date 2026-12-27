@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-28",
+  "number": 9,
+  "moved": [
+    {
+      "project_id": "stockage-batteries-eskom-distribution",
+      "line": {
+        "fr": "La NDB annonce le 23 décembre avoir commencé à décaisser un prêt de 1 400 millions de rands à Eskom. Il cofinance 360 MW de batteries, environ 1 440 MWh, dans des postes de distribution.",
+        "en": "The NDB announced on 23 December that it had begun disbursing a 1,400 million rand loan to Eskom. It co-finances 360 MW of batteries, about 1,440 MWh, at distribution substations."
+      }
+    }
+  ],
+  "deal": {
+    "project_id": "stockage-batteries-eskom-distribution",
+    "title": {
+      "fr": "La NDB prête 1 400 millions de rands à Eskom pour 360 MW de batteries",
+      "en": "NDB lends 1,400 million rand to Eskom for 360 MW of batteries"
+    },
+    "body": {
+      "fr": "Eskom reçoit un prêt de 1 400 millions de rands de la Nouvelle banque de développement (NDB). La NDB a annoncé le 23 décembre 2026 avoir commencé à le décaisser. Le décaissement suit la signature de l'accord de prêt, dont la date n'est pas publiée.\n\nLe prêt cofinance le projet de stockage par batteries d'Eskom : 360 MW, soit environ 1 440 MWh. Les batteries seront installées dans des postes de distribution du Cap-Occidental, du Cap-Nord, du Cap-Oriental et du KwaZulu-Natal.\n\nLe prêt n'est pas le coût total du projet. La NDB cite aussi la BIRD, la BAD et des fonds propres d'Eskom, sans montants.\n\nLa NDB ne nomme ni l'entreprise EPC ni la date de mise en service.",
+      "en": "Eskom is receiving a 1,400 million rand loan from the New Development Bank (NDB). The NDB announced on 23 December 2026 that it had begun disbursing it. Disbursement follows the signing of the loan agreement, whose date has not been published.\n\nThe loan co-finances Eskom's battery energy storage project: 360 MW, or about 1,440 MWh. The batteries will be installed at distribution substations in the Western Cape, Northern Cape, Eastern Cape and KwaZulu-Natal.\n\nThe loan is not the total project cost. The NDB also cites the IBRD, the AfDB and Eskom's own funds, without amounts.\n\nThe NDB names neither the EPC contractor nor the commissioning date."
+    }
+  },
+  "analysis": {
+    "title": {
+      "fr": "Les 360 MW de batteries d'Eskom iront dans des postes de distribution",
+      "en": "Eskom will place its 360 MW of batteries at distribution substations"
+    },
+    "body": {
+      "fr": "Eskom reçoit un prêt de 1 400 millions de rands de la Nouvelle banque de développement (NDB). La NDB a annoncé le 23 décembre 2026 avoir commencé à le décaisser. Le prêt cofinance 360 MW de batteries, soit environ 1 440 MWh, dans des postes de distribution de quatre provinces.\n\nLe rapport entre énergie et puissance donne environ 4 heures de décharge à pleine puissance (calcul Koridor, 1 440 MWh pour 360 MW). La NDB donne les deux chiffres, mais l'énergie est approximative. Le ratio l'est donc aussi.\n\nUne durée de cet ordre sert d'abord à déplacer de l'énergie dans la journée. Une batterie de 4 heures peut se charger en milieu de journée et se décharger à la pointe du soir. Le réglage de fréquence demande surtout de la puissance et se contente de durées plus courtes.\n\nEskom prépare aussi la STEP de Tubatse, dans le Limpopo : jusqu'à 1,5 GW et 21 GWh. Le rapport atteint 14 heures (calcul Koridor, sur les valeurs maximales annoncées par Eskom). Eskom y a lancé le 13 octobre 2026 un appel à qualification pour choisir un partenaire stratégique.\n\nLes deux projets n'ont pas le même rôle. Les batteries répartissent quelques heures de stockage sur des postes proches de la consommation. La STEP concentre un stockage plus long sur un seul site.\n\nLe raccordement en distribution change l'ingénierie. Chaque batterie se branche sur un poste de distribution, dont le transformateur et les protections limitent la puissance admissible. La NDB ne donne ni le nombre de sites, ni leur puissance unitaire, ni la tension de raccordement.\n\nRépartir 360 MW sur quatre provinces suppose plusieurs chantiers menés en parallèle. Le nombre de contrats EPC, le fournisseur des batteries et la date de mise en service ne sont pas publiés. Ce sont les premiers risques d'exécution à surveiller.\n\nLe prêt de la NDB n'est pas le coût total du projet. La NDB cite la BIRD, la BAD et des fonds propres d'Eskom, sans montants. Faute de coût total, Koridor ne calcule pas de coût par MWh.\n\nÀ suivre : les montants apportés par la BIRD et la BAD, et la liste des postes de distribution retenus.",
+      "en": "Eskom is receiving a 1,400 million rand loan from the New Development Bank (NDB). The NDB announced on 23 December 2026 that it had begun disbursing it. The loan co-finances 360 MW of batteries, or about 1,440 MWh, at distribution substations in four provinces.\n\nThe ratio of energy to power gives about 4 hours of discharge at full power (Koridor calculation, 1,440 MWh for 360 MW). The NDB gives both figures, but the energy figure is approximate. So is the ratio.\n\nA duration of this order is used first to shift energy within the day. A 4-hour battery can charge around midday and discharge at the evening peak. Frequency regulation mainly requires power and can make do with shorter durations.\n\nEskom is also preparing the Tubatse pumped storage scheme, in Limpopo: up to 1.5 GW and 21 GWh. The ratio reaches 14 hours (Koridor calculation, on the maximum values announced by Eskom). On 13 October 2026, Eskom issued a request for qualification to select a strategic partner for Tubatse.\n\nThe two projects do not play the same role. The batteries spread a few hours of storage across substations close to demand. The pumped storage scheme concentrates longer-duration storage on a single site.\n\nConnection at distribution level changes the engineering. Each battery connects to a distribution substation, whose transformer and protection systems limit the power it can accept. The NDB gives neither the number of sites, nor their individual capacity, nor the connection voltage.\n\nSpreading 360 MW across four provinces implies several construction sites running in parallel. The number of EPC contracts, the battery supplier and the commissioning date have not been published. These are the first execution risks to watch.\n\nThe NDB loan is not the total project cost. The NDB cites the IBRD, the AfDB and Eskom's own funds, without amounts. Without a total cost, Koridor does not calculate a cost per MWh.\n\nTo watch: the amounts provided by the IBRD and the AfDB, and the list of selected distribution substations."
+    }
+  }
+}
