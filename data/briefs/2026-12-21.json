@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-21",
+  "number": 8,
+  "moved": [
+    {
+      "project_id": "desert-to-power-nigeria-phase-1",
+      "line": {
+        "fr": "La BAD accorde le 15 décembre au Nigeria un prêt de 400 millions de dollars pour la phase 1 du programme Desert to Power. L'Agence nigériane d'électrification rurale le met en œuvre.",
+        "en": "The AfDB granted Nigeria a $400 million loan on 15 December for phase 1 of the Desert to Power programme. Nigeria's Rural Electrification Agency is implementing it."
+      }
+    },
+    {
+      "project_id": "ligne-ferroviaire-tunis-bizerte",
+      "line": {
+        "fr": "La BAD accorde le 11 décembre à la Tunisie un prêt de 154 millions d'euros. Il finance la première tranche de la réhabilitation de la ligne Tunis–Bizerte (90,5 km).",
+        "en": "The AfDB granted Tunisia a €154 million loan on 11 December. It finances the first phase of the rehabilitation of the Tunis–Bizerte line (90.5 km)."
+      }
+    },
+    {
+      "project_id": "energy-valley-egypte",
+      "line": {
+        "fr": "La BAD annonce le 16 décembre jusqu'à 100 millions de dollars pour Energy Valley, en Égypte. Le projet associe 1,7 GW de solaire et 3 935 MWh de stockage.",
+        "en": "The AfDB announced up to $100 million for Energy Valley, in Egypt, on 16 December. The project pairs 1.7 GW of solar with 3,935 MWh of storage."
+      }
+    },
+    {
+      "project_id": "route-edea-kribi-parzik",
+      "line": {
+        "fr": "Le ministre camerounais des Travaux publics lance le 30 novembre la reconstruction de la route Edéa–Kribi (environ 110 km). La BAD la finance à hauteur de 101 milliards de francs CFA.",
+        "en": "Cameroon's Minister of Public Works launched the reconstruction of the Edéa–Kribi road (about 110 km) on 30 November. The AfDB is financing it with 101 billion CFA francs."
+      }
+    },
+    {
+      "project_id": "usine-dessalement-mamelles",
+      "line": {
+        "fr": "Le président sénégalais inaugure le 3 décembre l'usine de dessalement des Mamelles, d'une capacité de 50 000 m³/j. Le Japon la finance à hauteur de 137 milliards de francs CFA, via la JICA.",
+        "en": "Senegal's President inaugurated the Mamelles desalination plant, with a capacity of 50,000 m³/day, on 3 December. Japan is financing it with 137 billion CFA francs, through JICA."
+      }
+    },
+    {
+      "project_id": "dorsale-transsaharienne-fibre-tchad",
+      "line": {
+        "fr": "Les 559 km de fibre optique de la Dorsale transsaharienne au Tchad passent le 2 décembre la réception technique provisoire, à Ngouri. L'exploitation attend la réception définitive et le transfert au concessionnaire.",
+        "en": "The 559 km of fibre optic cable on the Trans-Saharan Backbone in Chad passed provisional technical acceptance in Ngouri on 2 December. Operation awaits final acceptance and handover to the concession holder."
+      }
+    },
+    {
+      "project_id": "ligne-161kv-legbassito-notse-kpalime",
+      "line": {
+        "fr": "Le Togo émet le 25 novembre un appel d'offres international en deux lots pour la ligne 161 kV Légbassito–Notsè–Kpalimé, financée par l'IDA. Offres attendues le 27 janvier 2027.",
+        "en": "Togo issued an international tender in two lots on 25 November for the IDA-financed Légbassito–Notsè–Kpalimé 161 kV line. Bids are due on 27 January 2027."
+      }
+    },
+    {
+      "project_id": "dessalement-grande-cote-senegal",
+      "line": {
+        "fr": "Le Pacte présidentiel sur l'eau, signé le 3 décembre au Sénégal, s'appuie notamment sur le projet de dessalement de la Grande Côte. Une centrale solaire de 300 MWc doit l'alimenter.",
+        "en": "The Presidential Water Pact, signed in Senegal on 3 December, relies in particular on the Grande Côte desalination project. A 300 MWp solar plant is to power it."
+      }
+    }
+  ],
+  "deal": {
+    "project_id": "desert-to-power-nigeria-phase-1",
+    "title": {
+      "fr": "La BAD prête 400 millions de dollars au Nigeria pour la phase 1 de Desert to Power",
+      "en": "AfDB lends $400 million to Nigeria for phase 1 of Desert to Power"
+    },
+    "body": {
+      "fr": "La BAD a accordé le 15 décembre 2026 un prêt de 400 millions de dollars au Nigeria. Il finance la phase 1 du programme Desert to Power. La banque l'a annoncé le 16 décembre.\n\nL'Agence nigériane d'électrification rurale met en œuvre le programme. Le prêt ne couvre pas le coût total du programme, que la fiche Koridor ne donne pas.\n\nLa BAD vise aussi à mobiliser environ 450 millions de dollars de capitaux privés et en monnaie locale. Cet objectif n'est pas un financement acquis, et Koridor ne l'ajoute pas au prêt.\n\nLa fiche ne donne encore ni la capacité à installer, ni les sites, ni les entreprises.",
+      "en": "The AfDB granted Nigeria a $400 million loan on 15 December 2026. It finances phase 1 of the Desert to Power programme. The bank announced it on 16 December.\n\nNigeria's Rural Electrification Agency is implementing the programme. The loan does not cover the programme's total cost, which the Koridor profile does not give.\n\nThe AfDB also aims to mobilise about $450 million in private and local-currency capital. This target is not secured financing, and Koridor does not add it to the loan.\n\nThe profile does not yet give the capacity to be installed, the sites or the contractors."
+    }
+  },
+  "analysis": {
+    "title": {
+      "fr": "Energy Valley associe 3 935 MWh de stockage à 1,7 GW de solaire en Égypte",
+      "en": "Energy Valley pairs 3,935 MWh of storage with 1.7 GW of solar in Egypt"
+    },
+    "body": {
+      "fr": "La BAD a annoncé le 16 décembre 2026 jusqu'à 100 millions de dollars pour Energy Valley, en Égypte. Le projet réunit 1,7 GW de solaire et 3 935 MWh de stockage sur trois sites : Minya, Abu Qir et Nagaa Hammadi. L'électricité sera vendue à EETC pendant 25 ans.\n\nLe stockage équivaut à environ 2,3 heures de la puissance solaire (calcul Koridor, 3 935 MWh pour 1,7 GW). Ce ratio n'est pas la durée de décharge des batteries : la fiche ne donne pas leur puissance en MW. Elle ne dit pas non plus si les 1,7 GW sont comptés en courant alternatif ou continu.\n\nLa puissance des batteries décide de leur usage. À énergie égale, une batterie peu puissante se décharge longtemps et peut reporter la production de midi vers la pointe du soir. Une batterie puissante se décharge vite et sert surtout au réglage de la fréquence.\n\nLa répartition des 1,7 GW et des 3 935 MWh entre les trois sites n'est pas publiée. Chaque site demande son poste d'évacuation et sa capacité d'accueil sur le réseau de transport. La fiche ne donne ni les tensions de raccordement, ni les longueurs de ligne.\n\nLa BAD estime le coût total à 1,65 milliard de dollars. Ses 100 millions de dollars en couvrent au plus environ 6 % (calcul Koridor). L'enveloppe comprend un prêt senior de 80 millions de dollars et 20 millions du Fonds pour les technologies propres.\n\nIl reste environ 1,55 milliard de dollars dont la fiche ne nomme pas les apporteurs (calcul Koridor, sur un coût estimé). Le développeur n'est pas nommé non plus. L'engagement annoncé par la BAD n'est pas un bouclage financier : en financement de projet, celui-ci suppose en général que toute la dette soit signée.\n\nLes montants de la BAD sont exprimés en dollars. La fiche ne dit pas dans quelle devise EETC paiera l'électricité. Si le tarif est payé en livres égyptiennes, la dette en dollars porte un risque de change pendant toute sa durée.\n\nNi l'entreprise EPC, ni la date de mise en service ne figurent dans la fiche.\n\nÀ suivre : le nom du développeur et de l'entreprise EPC, et la répartition des capacités entre Minya, Abu Qir et Nagaa Hammadi.",
+      "en": "The AfDB announced up to $100 million for Energy Valley, in Egypt, on 16 December 2026. The project comprises 1.7 GW of solar and 3,935 MWh of storage across three sites: Minya, Abu Qir and Nagaa Hammadi. The electricity will be sold to EETC for 25 years.\n\nThe storage equals about 2.3 hours of the solar capacity (Koridor calculation, 3,935 MWh for 1.7 GW). This ratio is not the batteries' discharge duration: the profile does not give their power rating in MW. Nor does it say whether the 1.7 GW is measured in AC or DC.\n\nThe batteries' power rating determines their use. For the same energy, a low-power battery discharges over a long period and can shift midday output to the evening peak. A high-power battery discharges quickly and is mainly used for frequency regulation.\n\nThe split of the 1.7 GW and the 3,935 MWh between the three sites has not been published. Each site needs its own evacuation substation and connection capacity on the transmission grid. The profile gives neither the connection voltages nor the line lengths.\n\nThe AfDB estimates the total cost at $1.65 billion. Its $100 million covers at most about 6% of that (Koridor calculation). The package comprises an $80 million senior loan and $20 million from the Clean Technology Fund.\n\nThat leaves about $1.55 billion whose providers the profile does not name (Koridor calculation, based on an estimated cost). Nor is the developer named. The commitment announced by the AfDB is not financial close: in project finance, close generally requires all the debt to be signed.\n\nThe AfDB amounts are in dollars. The profile does not say in which currency EETC will pay for the electricity. If the tariff is paid in Egyptian pounds, the dollar debt carries a currency risk over its entire term.\n\nNeither the EPC contractor nor the commissioning date appears in the profile.\n\nTo watch: the names of the developer and the EPC contractor, and the split of capacity between Minya, Abu Qir and Nagaa Hammadi."
+    }
+  }
+}
